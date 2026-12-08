@@ -1,13 +1,5 @@
-</div>
-
-
-<div align="center"> 
-
-⠀ ![](https://komarev.com/ghpvc/?username=achillesofphthia&abbreviated=true&label=STARS&color=9e5fb0)
-   
-![](https://files.catbox.moe/ekowp5.gif) 
-
-
-thanks locket
+yeah my identity shifts too much to have a proper sp/rentry 
+i block freely uhhhhh i barely interact first and im hesitant to talk to ppl
+suspected adhd/bipolar iwc
 
 
